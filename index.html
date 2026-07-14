@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client Details</title>
+<style>
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family: Arial, sans-serif;
+}
+body {
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+background: #f4f6f8;
+padding: 20px;
+}
+.container {
+width: 100%;
+max-width: 500px;
+background: #ffffff;
+padding: 28px;
+border-radius: 12px;
+box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+}
+h1 {
+text-align: center;
+margin-bottom: 22px;
+color: #222222;
+}
+.form-group {
+margin-bottom: 16px;
+}
+label {
+display: block;
+margin-bottom: 6px;
+font-weight: 600;
+color: #333333;
+}
+input,
+textarea {
+width: 100%;
+padding: 11px 12px;
+border: 1px solid #cfd6dd;
+border-radius: 7px;
+font-size: 15px;
+}
+textarea {
+min-height: 90px;
+resize: vertical;
+}
+button {
+width: 100%;
+border: none;
+padding: 12px;
+border-radius: 7px;
+background: #6d5dfc;
+color: #ffffff;
+font-size: 16px;
+font-weight: 700;
+cursor: pointer;
+}
+button:disabled {
+opacity: 0.65;
+cursor: not-allowed;
+}
+#message {
+margin-top: 14px;
+text-align: center;
+min-height: 20px;
+font-size: 14px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Client Details Form</h1>
+<form id="clientForm">
+<div class="form-group">
+<label for="clientName">Client Name</label>
+<input id="clientName" type="text" required>
+</div>
+<div class="form-group">
+<label for="email">Email Address</label>
+<input id="email" type="email" required>
+</div>
+<div class="form-group">
+<label for="phone">Phone Number</label>
+<input id="phone" type="tel" required>
+</div>
+<div class="form-group">
+<label for="company">Company Name</label>
+<input id="company" type="text" required>
+</div>
+<div class="form-group">
+<label for="notes">Notes</label>
+<textarea id="notes"></textarea>
+</div>
+<button id="saveButton" type="submit">Save Client</button>
+<p id="message"></p>
+</form>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>
